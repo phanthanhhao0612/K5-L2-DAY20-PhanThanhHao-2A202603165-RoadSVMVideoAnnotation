@@ -1,10 +1,20 @@
-# Không commit video gốc & gói zip chia file lên Git
+# Không commit video gốc, gói zip & file nội bộ không thuộc yêu cầu nộp bài lab
 raw/*.mp4
 raw/*.mov
 raw/*.mkv
 raw/*.avi
 !raw/.gitkeep
 packages/
+review_html/
+prelabel_preview/
+Lab_Day_20.html
+COMMIT_GUIDE.md
+SUBMISSION_CHECKLIST.md
+scripts/build_review_html.py
+scripts/setup_cvat_tasks.py
+scripts/upload_cvat_prelabel.py
+scripts/export_cvat_all.py
+scripts/finalize_lab20.py
 
 # Python cache & model weights
 __pycache__/
@@ -18,6 +28,3 @@ venv/
 Thumbs.db
 .vscode/
 .idea/
-
-# Goi zip nop bai ca nhan (da giai nen vao repo)
-*.zip

@@ -1,0 +1,5 @@
+# Thư mục chứa file export định dạng CVAT for video 1.1:
+# - Overlap clip Round 1: team_c01_ann1.xml (Hào), team_c01_ann2.xml (Đại)
+# - Overlap clip Round 2: team_c01_r2_tuan.xml, team_c01_r2_than.xml
+# - Bản chuẩn nhóm:       team_c01_gold.xml, team_c02_gold.xml
+# - Clip riêng:           team_c03_hao.xml .. team_c10_than.xml
