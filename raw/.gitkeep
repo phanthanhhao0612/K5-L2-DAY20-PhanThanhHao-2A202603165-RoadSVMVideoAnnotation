@@ -1,0 +1,2 @@
+# Đặt 10 video gốc vào thư mục này: v01.mp4 .. v10.mp4
+# Video gốc KHÔNG được push lên Git (đã chặn trong .gitignore)

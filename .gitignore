@@ -1,0 +1,20 @@
+# Không commit video gốc & gói zip chia file lên Git
+raw/*.mp4
+raw/*.mov
+raw/*.mkv
+raw/*.avi
+!raw/.gitkeep
+packages/
+
+# Python cache & model weights
+__pycache__/
+*.pyc
+*.pt
+.venv/
+venv/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
