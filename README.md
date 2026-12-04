@@ -58,3 +58,33 @@ Lab 20/
 2. Không sửa guideline bằng lời nói; mọi thay đổi đi qua Google Form CR (vi phạm bị trừ 5 điểm).
 3. Mọi kết luận phải có số liệu cụ thể (vi phạm bị trừ 5 điểm/lần).
 4. Clip chưa có dòng nguồn & giấy phép hợp lệ trong `data/sources.csv` thì không đưa vào CVAT.
+
+## Phần việc của Đào Quang Tuấn (Reviewer R1 · Pre-label · Annotator R2)
+
+| File | Nội dung |
+|---|---|
+| `scripts/run_prelabel.py` | Pre-label 5 lớp (SegFormer-B1 16:9 + YOLO11s + bộ lọc `crosswalk`/`lane`) → XML CVAT for video 1.1 |
+| `scripts/prelabel_acceptance.py` | Đếm Giữ / Sửa / Xóa / Bỏ sót theo track (pre-label vs. bản đã sửa) |
+| `scripts/check_tracks.py` | Tự kiểm lỗi QCV-21..24 trên 1 file XML |
+| `scripts/build_review_html.py` | Dựng trang HTML xem lại nhãn theo frame để kiểm chéo |
+| `scripts/finalize_lab20.py` | Chốt team-gold, sinh phiếu QC 2, log kiểm chéo R1, ảnh bằng chứng làm mờ (QCD-26) |
+| `cvat_export/teamA_c{03,04,07,09}_prelabel.xml` | Kết quả pre-label gốc của model |
+| `cvat_export/teamA_c{04,07,09}_tuan.xml` | Nhãn Round 1 của Tuấn sau khi kiểm sửa pre-label |
+| `reports/prelabel_report.md` | Báo cáo đánh giá pre-label (Task 2) |
+| `qc/round1_review_log.csv` | 16 lỗi QCV-24 phát hiện khi kiểm chéo Round 1 |
+| `evidence/blurred_c09_f10.jpg` | Ảnh bằng chứng đã làm mờ biển số & mặt người |
+| `slides/slide_04_edge_cases_cr.md`, `present.pptx` | Slide 4 và file trình bày tổng của nhóm |
+| `retro/retro_dao_quang_tuan.md` | Exit ticket & retro cá nhân |
+
+Tái lập số liệu trong báo cáo (chạy từ thư mục gốc dự án):
+
+```bash
+# Kết quả mong đợi: 12 track = Giữ 5 (41.7%) · Sửa 3 (25.0%) · Xóa 4 (33.3%) · Bỏ sót 1
+python scripts/prelabel_acceptance.py --prelabel cvat_export/teamA_c09_prelabel.xml --edited cvat_export/teamA_c09_tuan.xml
+
+# Kiểm QCV-21..24 (c04: 2 lỗi QCV-24 · c07: 3 · c09: 2)
+python scripts/check_tracks.py --xml cvat_export/teamA_c09_tuan.xml
+
+# Chạy lại pre-label (cần torch, transformers, ultralytics, opencv-python; GPU khuyến nghị)
+python scripts/run_prelabel.py --frames frames --out cvat_export
+```

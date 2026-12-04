@@ -18,3 +18,6 @@ venv/
 Thumbs.db
 .vscode/
 .idea/
+
+# Goi zip nop bai ca nhan (da giai nen vao repo)
+*.zip
