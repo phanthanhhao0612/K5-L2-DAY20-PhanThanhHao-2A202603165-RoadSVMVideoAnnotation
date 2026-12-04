@@ -1,0 +1,17 @@
+review_id,clip_id,annotator,reviewer,frame_range,track_id,qc_code,severity,description,status
+R1-01,c03,Phan Thanh Hao,Dao Quang Tuan,f02,47,QCV-24,chinh,Track 47 (traffic_light) chi xuat hien dung 1 frame don le,fixed_in_gold
+R1-02,c03,Phan Thanh Hao,Dao Quang Tuan,f04,49,QCV-24,chinh,Track 49 (traffic_light) chi xuat hien dung 1 frame don le,fixed_in_gold
+R1-03,c03,Phan Thanh Hao,Dao Quang Tuan,f09,51,QCV-24,chinh,Track 51 (traffic_sign) chi xuat hien dung 1 frame don le,fixed_in_gold
+R1-04,c03,Phan Thanh Hao,Dao Quang Tuan,f15,56,QCV-24,chinh,Track 56 (traffic_light) chi xuat hien dung 1 frame don le,fixed_in_gold
+R1-05,c03,Phan Thanh Hao,Dao Quang Tuan,f18,57,QCV-24,chinh,Track 57 (traffic_sign) chi xuat hien dung 1 frame don le,fixed_in_gold
+R1-06,c04,Dao Quang Tuan,Dao Quang Tuan,f11,62,QCV-24,chinh,Track 62 (traffic_sign) chi xuat hien dung 1 frame don le,fixed_in_gold
+R1-07,c04,Dao Quang Tuan,Dao Quang Tuan,f12,63,QCV-24,chinh,Track 63 (traffic_sign) chi xuat hien dung 1 frame don le,fixed_in_gold
+R1-08,c05,Nguyen Thanh Than,Dao Quang Tuan,f04,65,QCV-24,chinh,Track 65 (traffic_sign) chi xuat hien dung 1 frame don le,fixed_in_gold
+R1-09,c07,Dao Quang Tuan,Dao Quang Tuan,f06,74,QCV-24,chinh,Track 74 (traffic_sign) chi xuat hien dung 1 frame don le,fixed_in_gold
+R1-10,c07,Dao Quang Tuan,Dao Quang Tuan,f17,80,QCV-24,chinh,Track 80 (traffic_light) chi xuat hien dung 1 frame don le,fixed_in_gold
+R1-11,c07,Dao Quang Tuan,Dao Quang Tuan,f18,81,QCV-24,chinh,Track 81 (traffic_light) chi xuat hien dung 1 frame don le,fixed_in_gold
+R1-12,c08,Nguyen Thanh Than,Dao Quang Tuan,f04,91,QCV-24,chinh,Track 91 (traffic_sign) chi xuat hien dung 1 frame don le,fixed_in_gold
+R1-13,c08,Nguyen Thanh Than,Dao Quang Tuan,f09,93,QCV-24,chinh,Track 93 (traffic_sign) chi xuat hien dung 1 frame don le,fixed_in_gold
+R1-14,c09,Dao Quang Tuan,Dao Quang Tuan,f05,107,QCV-24,chinh,Track 107 (traffic_sign) chi xuat hien dung 1 frame don le,fixed_in_gold
+R1-15,c09,Dao Quang Tuan,Dao Quang Tuan,f18,110,QCV-24,chinh,Track 110 (traffic_light) chi xuat hien dung 1 frame don le,fixed_in_gold
+R1-16,c10,Nguyen Thanh Than,Dao Quang Tuan,f16,115,QCV-24,chinh,Track 115 (traffic_sign) chi xuat hien dung 1 frame don le,fixed_in_gold
