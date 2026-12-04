@@ -7,7 +7,7 @@ from pathlib import Path
 
 import requests
 
-ROOT = Path(r"c:\Users\phant\Downloads\Lab 20")
+ROOT = Path(__file__).resolve().parents[1]  # thu muc goc du an, khong hardcode duong dan may ca nhan
 OUT_DIR = ROOT / "cvat_export"
 OUT_DIR.mkdir(exist_ok=True)
 

@@ -13,7 +13,7 @@ from pathlib import Path
 
 import requests
 
-ROOT = Path(r"c:\Users\phant\Downloads\Lab 20")
+ROOT = Path(__file__).resolve().parents[1]  # thu muc goc du an, khong hardcode duong dan may ca nhan
 FRAMES_DIR = ROOT / "frames"
 XML_DIR = ROOT / "cvat_export"
 
